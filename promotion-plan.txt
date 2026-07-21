@@ -26,3 +26,16 @@ community updates, Instagram to post colourful photographs and short
 videos, and YouTube to publish the festival teaser. These platforms will
 help attract families, local residents and visitors while promoting the
 festival's food, entertainment and seasonal activities.
+SEO Simulation Results
+
+Tool Used: Seobility SEO Checker
+Live Website:
+https://sweetbutterfly634-dotcom.github.io/seopromotion/
+
+The website received an on-page SEO score of 64%. It performed strongly
+for metadata at 94%, page structure at 100%, and links at 86%. Page
+quality scored 48%, showing that the website could benefit from more
+detailed, keyword-focused written content. Seobility also identified one
+critical issue that should be reviewed. Future improvements could include
+adding more relevant content, descriptive links and regular event updates
+or blog posts.

@@ -1,36 +1,17 @@
-PROJECT NAME
-Harvest Festival 2026
+Harvest Festival 2026 Multimedia Showcase
+Student: Vanessa Chalifoux
 
-STUDENT NAME
-Vanessa Chalifoux
+Open the project in Visual Studio Code and use Live Server to test it.
+This is important because caption tracks may not load correctly when index.html is opened directly as a file.
 
-DATE
-July 14, 2026
+Required files:
+- index.html
+- style.css
+- media/harvest-audio.mp3
+- media/harvest-video.mp4
+- media/captions.vtt
+- media/harvest-poster.jpg
+- outline.txt
+- screenshots/ folder
 
-PROJECT DESCRIPTION
-This website promotes a community Harvest Festival. It includes a festival
-schedule, an audio preview, a video teaser, captions, and a pumpkin favicon.
-
-FILES INCLUDED
-index.html - Contains the structure and content of the webpage.
-style.css - Contains the website colours, layout, and formatting.
-favicon.ico - Pumpkin icon displayed in the browser tab.
-media/harvest-audio.mp3 - Festival audio preview.
-media/harvest-video.mp4 - Harvest Festival video teaser.
-media/captions.vtt - English captions for the video.
-
-FEATURES
-- Semantic HTML5 elements
-- Accessible audio and video controls
-- Video captions
-- Responsive page design
-- Styled festival schedule table
-- Custom pumpkin favicon
-
-HOW TO OPEN THE PROJECT
-Open index.html in a web browser such as Microsoft Edge, Google Chrome,
-or Firefox.
-
-MEDIA CREDITS
-Add the source or creator information for any audio and video used in
-the project.
+The page is mobile-first. On small screens, the schedule changes into stacked cards. On desktop screens, the audio and video sections appear side by side.

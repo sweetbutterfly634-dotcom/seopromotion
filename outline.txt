@@ -13,10 +13,10 @@ Schedule:
 2:30 PM – Apple Cider Tasting – Harvest Market
 
 Audio Preview:
-Festival Audio Preview, such as background fall music or a welcome message.
+A short welcome message introducing the Harvest Festival.
 
 Video Teaser:
-Harvest Festival Video Teaser showing festival highlights, food booths, pumpkins, music, and families enjoying the event.
+A one-minute autumn-themed video showing pumpkins, hay bales, flowers, falling leaves, and other harvest decorations. English captions are included.
 
 Mobile Wireframe:
 --------------------------------
@@ -24,7 +24,8 @@ Mobile Wireframe:
 | Event description            |
 --------------------------------
 | Festival Schedule            |
-| Time | Activity | Location   |
+| Time / Activity / Location   |
+| Stacked schedule cards       |
 --------------------------------
 | Audio Preview                |
 | [ Audio Player ]             |
@@ -36,18 +37,15 @@ Mobile Wireframe:
 --------------------------------
 
 Desktop Wireframe:
------------------------------------------------------
-| Harvest Festival 2026                             |
-| Event description                                 |
------------------------------------------------------
-| Festival Schedule                                 |
-| Time        | Activity              | Location     |
------------------------------------------------------
-| Audio Preview                                     |
-| [ Audio Player ]                                  |
------------------------------------------------------
-| Video Teaser                                      |
-| [ Video Player with Captions ]                    |
------------------------------------------------------
-| Footer                                            |
------------------------------------------------------
+----------------------------------------------------------
+| Harvest Festival 2026                                  |
+| Event description                                      |
+----------------------------------------------------------
+| Festival Schedule                                      |
+| Time       | Activity                    | Location      |
+----------------------------------------------------------
+| Audio Preview       | Video Teaser                      |
+| [ Audio Player ]    | [ Video Player with Captions ]   |
+----------------------------------------------------------
+| Footer                                                   |
+----------------------------------------------------------
