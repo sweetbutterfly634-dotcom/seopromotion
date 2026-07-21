@@ -1,0 +1,53 @@
+Harvest Festival 2026 – Content Outline
+
+Event Title:
+Harvest Festival 2026
+
+Event Description:
+Harvest Festival 2026 is a fun community celebration filled with local food, music, handmade crafts, pumpkin displays, and family activities. Visitors can enjoy seasonal treats, live entertainment, and a welcoming fall atmosphere.
+
+Schedule:
+10:00 AM – Opening Welcome and Market Walk – Main Entrance
+11:30 AM – Pumpkin Decorating Contest – Family Tent
+1:00 PM – Live Folk Music Performance – Community Stage
+2:30 PM – Apple Cider Tasting – Harvest Market
+
+Audio Preview:
+Festival Audio Preview, such as background fall music or a welcome message.
+
+Video Teaser:
+Harvest Festival Video Teaser showing festival highlights, food booths, pumpkins, music, and families enjoying the event.
+
+Mobile Wireframe:
+--------------------------------
+| Harvest Festival 2026        |
+| Event description            |
+--------------------------------
+| Festival Schedule            |
+| Time | Activity | Location   |
+--------------------------------
+| Audio Preview                |
+| [ Audio Player ]             |
+--------------------------------
+| Video Teaser                 |
+| [ Video Player with CC ]     |
+--------------------------------
+| Footer                       |
+--------------------------------
+
+Desktop Wireframe:
+-----------------------------------------------------
+| Harvest Festival 2026                             |
+| Event description                                 |
+-----------------------------------------------------
+| Festival Schedule                                 |
+| Time        | Activity              | Location     |
+-----------------------------------------------------
+| Audio Preview                                     |
+| [ Audio Player ]                                  |
+-----------------------------------------------------
+| Video Teaser                                      |
+| [ Video Player with Captions ]                    |
+-----------------------------------------------------
+| Footer                                            |
+-----------------------------------------------------
